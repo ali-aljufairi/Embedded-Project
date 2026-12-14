@@ -8,12 +8,10 @@ This project enables object detection on the ESP32-CAM. Captured images are prep
 
 ### Web Interface
 
-<!-- ![Project Screenshot](webpage.png) -->
 <img src="webpage.png" alt="Project Screenshot" />
 
 ### ESP32-CAM Module
 
-<!-- ![ESP32-CAM](esp32cam.jpg) -->
 <img src="esp32cam.jpg" height="200" alt="ESP32-CAM" />
 
 
@@ -28,8 +26,8 @@ This project enables object detection on the ESP32-CAM. Captured images are prep
 
 ## Technologies Used
 
-- [**ESP32-CAM:**](https://www.espressif.com/en/products/modules/esp32-cam) A low-cost development board with an integrated camera.
+- **ESP32-CAM:** A low-cost development board with an integrated camera.
 - [**TensorFlow Lite:**](https://www.tensorflow.org/lite) A lightweight framework for machine learning inference on microcontrollers.
 - [**Edge Impulse:**](https://www.edgeimpulse.com/) A platform for training and deploying machine learning models on edge devices.
-- [**PlatformIO:**](https://platformio.org/) Arguably the best IDE for embedded development.
+- [**PlatformIO:**](https://platformio.org/) Build and upload configuration lives in [platformio.ini](platformio.ini).
 - [**FreeRTOS:**](https://www.freertos.org/) A real-time operating system kernel for embedded devices.
